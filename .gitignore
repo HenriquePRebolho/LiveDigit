@@ -1,3 +1,24 @@
-/output
-/input
-/bounding_boxes
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+
+# Documentation / explanation files not required to run the project.
+# Keep only README.md (the user-facing guide); ignore CLAUDE.md, ARCHITECTURE.md,
+# summary.md and any other .md notes.
+*.md
+!README.md
+
+# Model + media artifacts
+*.mov
+*.mp4
+input/*
+output/*
+out*.jpg
+out*.mp4
