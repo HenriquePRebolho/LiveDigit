@@ -1,3 +1,35 @@
-/output
-/input
-/bounding_boxes
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+
+# dev documentation / explanation files not required to run the project.
+# Keep only README.md (the user-facing guide)
+*.md
+!README.md
+
+# Deliverable documentation (report, PlantUML sources, rendered diagrams) —
+# generated for evaluation, not part of the runnable project.
+docs/
+
+# Model + media artifacts
+*.mov
+*.mp4
+out*.jpg
+out*.mp4
+
+# Claude config (folder + local instructions)
+.claude/
+
+# Inputs/outputs
+input/
+output/
+
+#.idea (opened in android studio by mistake)
+.idea/
